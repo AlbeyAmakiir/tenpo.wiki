@@ -15,7 +15,7 @@ The calendar is a [lunisolar calendar](https://en.wikipedia.org/wiki/Lunisolar_c
 * Days always start at sunset. I take "sunset" to be the moment the top visible edge of the sun touches the horizon. This makes days (in both the 24 hour sense and the day/night sense) vary in length.
 * Months alternate between 29 and 30 days long. 29 on odd days, 30 on even. Years usually have 12 months, but sometimes have 13. The 13th month, when present, is _also_ 30 days long. Months begin with the New Moon, at least roughly.
 * Years may be 12 or 13 months long, 354 or 384 days long respectively. They run in an 8-year cycle of 12, 13, 12, 12, 13, 12, 13, 12. Then it repeats.
-* The first day of the calendar is said to be "the Spring Equinox of 2001, The year Sonja published toki pona to the world.". While it's often treated as 2001/03/27, this neither lines up with the equinox, nor the new moon. I am instead using the nearest new moon to the equinox: 2001/03/25 01:21:37 UTC+0.
+* The first day of the calendar is said to be "the Spring Equinox of 2001, The year Sonja published toki pona to the world.". While it's often treated as 2001/03/27, this neither lines up with the equinox, nor the new moon. I am instead using the sunset nearest to the moment of the nearest new moon to the equinox: 2001/03/25 01:21:37 UTC+0. That means the sunsets of the 12 hours before and after this moment should cover the whole world.
 * The first date is: Year 0, Month 1, Day 1.
 * Month names are written as "mun -Name-", with the name using a capital initial letter even though they're all toki pona words. They are, in order:
 
