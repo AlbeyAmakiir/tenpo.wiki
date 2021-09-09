@@ -1,4 +1,3 @@
-# How toki pona time works
 ## Origin
 As stated on the readme, I am using designs by other people:
 * [Calendar design](https://www.reddit.com/r/tokipona/comments/dr378j/lunisolar_calendar_for_toki_pona_done/) by [u/pisceyo](https://www.reddit.com/user/pisceyo/)
