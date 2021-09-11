@@ -21,13 +21,13 @@ The calendar is a [lunisolar calendar](https://en.wikipedia.org/wiki/Lunisolar_c
 
 29 days | 30 days
 ------- | -------
-Wan | Kon
-Seli | Ma
-Telo | Mama
-Kasi | Pipi
-Kala | Akesi
-Waso | Soweli
-n/a | Namako
+mun Wan | mun Kon
+mun Seli | mun Ma
+mun Telo | mun Mama
+mun Kasi | mun Pipi
+mun Kala | mun Akesi
+mun Waso | mun Soweli
+~~n/a~~ | mun Namako
 
 ## Clock
 Since the clock was already specified to [start at sunset](https://en.wikipedia.org/wiki/Hour#Counting_from_sunset), I took inspiration from "temporal hours", or [unequal hours](https://en.wikipedia.org/wiki/Hour#Unequal_hours). However, this system doesn't really use "hours", per se.
