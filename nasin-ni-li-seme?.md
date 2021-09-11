@@ -30,5 +30,16 @@ mun Waso | mun Soweli
 * jan [u/pisceyo](https://www.reddit.com/user/pisceyo/) li toki e ni: tenpo suno wan li lon tenpo sike Kekolijan (Gregorian) 2001 li lon tenpo pi suno en pimeja sama. jan ante li toki e ni: tenpo ni li "2001/03/27". taso, tenpo ona li sama ala. kin la, tenpo ona li jo ala e mun len. tan ni la, mi alasa e tenpo pona. mi kama sona e tenpo ni: ma pi pini pi tenpo suno 2001/03/25 01:21:37 UTC+0. ma ante li kepeken e pini pi tenpo suno lon poka tenpo ona.
 
 ## tenpo suno
-[pini suno](https://en.wikipedia.org/wiki/Hour#Counting_from_sunset)
-[tenpo kipisi suno ante](https://en.wikipedia.org/wiki/Hour#Unequal_hours)
+open la, mi pilin e ni: [tenpo kipisi suno ante](https://en.wikipedia.org/wiki/Hour#Unequal_hours) li pona.
+
+* [tenpo pimeja li nanpa wan](https://en.wikipedia.org/wiki/Hour#Counting_from_sunset). tenpo suno li nanpa tu. ona tu li jo e tenpo kipisi luka wan.
+* tenpo pimeja tu wan li tan e len suli:
+  * pimeja pana
+  * pimeja len
+  * pimeja weka
+* tenpo suno tu wan li tan e tawa suno:
+  * suno kama
+  * suno awen
+  * suno tawa
+* tenpo ante la, suli tenpo suno en tenpo pimeja li ante. ona lon ma pi linja suno poka ala li ante suli.
+* tenpo mute la, lon palisa wawa poka pi ma ale la, tenpo pimeja anu tenpo suno li ken weka. nasin tenpo ante kin li pakala lon ma ona. jan lon ma ona li wile e tenpo pona tawa ona. mi wile e ni: ilo ni li pona tawa jan ona kin.
