@@ -28,6 +28,7 @@ mun Waso | mun Soweli
 
 * tenpo suno nanpa wan li: `tenpo sike ala, tenpo mun Wan, tenpo suno wan`.
 * jan [u/pisceyo](https://www.reddit.com/user/pisceyo/) li toki e ni: tenpo suno wan li lon tenpo sike Kekolijan (Gregorian) 2001 li lon tenpo pi suno en pimeja sama. jan ante li toki e ni: tenpo ni li "2001/03/27". taso, tenpo ona li sama ala. kin la, tenpo ona li jo ala e mun len. tan ni la, mi alasa e tenpo pona. mi kama sona e tenpo ni: ma pi pini pi tenpo suno 2001/03/25 01:21:37 UTC+0. ma ante li kepeken e pini pi tenpo suno lon poka tenpo ona.
+* tenpo ni li tenpo suno pini lon nanpa ma (0°N, -107.99°W). tan ni la, linja tenpo pi ma ale li lon +72.01°E.
 
 ## tenpo suno
 open la, mi pilin e ni: [tenpo kipisi suno ante](https://en.wikipedia.org/wiki/Hour#Unequal_hours) li pona.
