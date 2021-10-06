@@ -30,6 +30,8 @@ mun Kala | mun Akesi
 mun Waso | mun Soweli
 ~~n/a~~ | mun Namako
 
+* Technically, every 19 8-year cycles (152 years), the toki pona calendar gets more out of sync with the equinox by 1.18674 days.
+
 ## Clock
 Since the clock was already specified to [start at sunset](https://en.wikipedia.org/wiki/Hour#Counting_from_sunset), I took inspiration from "temporal hours", or [unequal hours](https://en.wikipedia.org/wiki/Hour#Unequal_hours). However, this system doesn't really use "hours", per se.
 
