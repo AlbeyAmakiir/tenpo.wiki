@@ -1,7 +1,7 @@
 # Planned
-* Optional clock. Currently, only calendar is implemented.
-* Sensible passing of commandline options.
 * Configuration file.
+* Optional clock. Currently, only calendar is implemented.
+* Sensible passing of commandline options to override config file.
 * Sunset and sunrise tied into the clock via Longitude and Latitude.
 * Actual builds to download.
 * Update tests to actually use the Nim unit test libraries (currently hand-made).
@@ -13,3 +13,4 @@
 * Levels of detail for clock.
 * Translate arbitrary times between toki pona and gregorian.
 * Formatting options.
+* Convert from toki pona time + latlon to another latlon.
