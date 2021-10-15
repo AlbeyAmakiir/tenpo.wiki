@@ -4,9 +4,11 @@
 * Configuration file.
 * Sunset and sunrise tied into the clock via Longitude and Latitude.
 * Actual builds to download.
+* Update tests to actually use the Nim unit test libraries (currently hand-made).
 
 # Nice to have
 * Option to show which year of 8-year cycle it is.
+* Month number (replace name or included with name)
 * Levels of detail for clock.
 * Translate arbitrary times between toki pona and gregorian.
 * Formatting options.
