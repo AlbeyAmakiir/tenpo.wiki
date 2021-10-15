@@ -8,6 +8,7 @@
 
 # Nice to have
 * Option to show which year of 8-year cycle it is.
+  * Also, whether there are 12 or 13 months this year.
 * Month number (replace name or included with name)
 * Levels of detail for clock.
 * Translate arbitrary times between toki pona and gregorian.
