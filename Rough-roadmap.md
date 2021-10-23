@@ -4,7 +4,6 @@
 * Sensible passing of commandline options to override config file.
 * Sunset and sunrise tied into the clock via Longitude and Latitude.
 * Actual builds to download.
-* Update tests to actually use the Nim unit test libraries (currently hand-made).
 
 # Nice to have
 * Option to show which year of 8-year cycle it is.
