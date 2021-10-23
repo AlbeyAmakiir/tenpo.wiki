@@ -1,7 +1,6 @@
 # Planned
-* Configuration file.
+* Configuration file, with defaults if absent, and overridable by command-line.
 * Optional clock. Currently, only calendar is implemented.
-* Sensible passing of commandline options to override config file.
 * Sunset and sunrise tied into the clock via Longitude and Latitude.
 * Actual builds to download.
 
