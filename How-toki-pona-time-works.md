@@ -1,6 +1,6 @@
 ## Origin
 As stated on the readme, I am using designs by other people:
-* [Calendar design](https://www.reddit.com/r/tokipona/comments/dr378j/lunisolar_calendar_for_toki_pona_done/) by [u/pisceyo](https://www.reddit.com/user/pisceyo/)
+* [[Calendar design|Original reddit post]] by u/pisceyo
 * [Month names](https://www.reddit.com/r/tokipona/comments/oikpr8/toki_tan_a_creation_story_in_toki_pona_inspired/) by [u/neonpixii](https://www.reddit.com/user/neonpixii/)
 * And I'll be using the [toki pona clock](https://www.reddit.com/r/tokipona/comments/p1qkb5/a_clock_for_the_toki_pona_lunisolar_calendar/) that I ([Albey Amakiir](https://github.com/AlbeyAmakiir)) designed.
 
