@@ -1,6 +1,6 @@
 ## tan
 mi kepeken nasin tenpo pi jan ante:
-* [nasin pi tenpo sike](https://www.reddit.com/r/tokipona/comments/dr378j/lunisolar_calendar_for_toki_pona_done/) tan jan [u/pisceyo](https://www.reddit.com/user/pisceyo/)
+* [[nasin pi tenpo sike|Original reddit post]] tan jan u/pisceyo
 * [nimi mun](https://www.reddit.com/r/tokipona/comments/oikpr8/toki_tan_a_creation_story_in_toki_pona_inspired/) tan jan [u/neonpixii](https://www.reddit.com/user/neonpixii/)
 * en [nasin pi tenpo suno](https://www.reddit.com/r/tokipona/comments/p1qkb5/a_clock_for_the_toki_pona_lunisolar_calendar/) tan mi ([jan Api](https://github.com/AlbeyAmakiir)).
 
